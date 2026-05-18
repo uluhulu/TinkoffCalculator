@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="mX2-p1-PeK">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="TinkoffCalculator" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vwT-kY-ihb">
+                                <rect key="frame" x="0.0" y="704.33333333333337" width="98.333333333333329" height="79.666666666666629"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title=",">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="F6X-6T-wig"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Go6-lE-xoI">
+                                <rect key="frame" x="196.66666666666666" y="625" width="97.999999999999972" height="79.333333333333371"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="3">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="KZw-pU-BKZ"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Zoe-AF-XJI">
+                                <rect key="frame" x="196.66666666666666" y="465.66666666666669" width="97.999999999999972" height="79.666666666666686"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="9">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="U78-x2-Mkw"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ARN-QV-B9b">
+                                <rect key="frame" x="98.333333333333343" y="465.66666666666669" width="98.333333333333343" height="79.666666666666686"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="8">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="yA8-t2-oVP"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lVN-zO-11x">
+                                <rect key="frame" x="0.0" y="465.66666666666669" width="98.333333333333329" height="79.666666666666686"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="7">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="eIH-YX-L0y"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="G9g-7K-gY1">
+                                <rect key="frame" x="196.66666666666666" y="545.33333333333337" width="97.999999999999972" height="79.666666666666629"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="6">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="eXB-dv-goc"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9Qu-gJ-dXx">
+                                <rect key="frame" x="98.333333333333343" y="545.33333333333337" width="98.333333333333343" height="79.666666666666629"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="5">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="26D-SY-CXX"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gOV-xT-ugW">
+                                <rect key="frame" x="0.0" y="545.33333333333337" width="98.333333333333329" height="79.666666666666629"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="4">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="dRG-BD-BGf"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="d9s-yb-6br">
+                                <rect key="frame" x="98.333333333333343" y="625" width="98.333333333333343" height="79.333333333333371"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="2">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="s8F-YI-vpD"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Exi-If-bpE">
+                                <rect key="frame" x="196.66666666666666" y="704.33333333333337" width="97.999999999999972" height="79.666666666666629"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="0">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="rMU-rh-oDk"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gyY-Ai-HBZ">
+                                <rect key="frame" x="294.66666666666669" y="704.33333333333337" width="98.333333333333314" height="79.666666666666629"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="=">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="calculateButtonPressed" destination="BYZ-38-t0r" eventType="touchUpInside" id="aQ1-Ie-g65"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="e33-Nc-64L">
+                                <rect key="frame" x="294.66666666666669" y="465.66666666666669" width="98.333333333333314" height="79.666666666666686"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="-">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="operationButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="CK7-pm-eW4"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JMY-Cn-zFe">
+                                <rect key="frame" x="294.66666666666669" y="545.33333333333337" width="98.333333333333314" height="79.666666666666629"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="x">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="operationButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="hLb-4s-2dl"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BBY-LG-t98">
+                                <rect key="frame" x="294.66666666666669" y="625" width="98.333333333333314" height="79.333333333333371"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="/">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="operationButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Pvl-Z4-Nb3"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="a3N-zc-OGS">
+                                <rect key="frame" x="294.66666666666669" y="386.33333333333331" width="98.333333333333314" height="79.333333333333314"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="+">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="operationButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="HbL-Yg-RXT"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bKY-0B-ZFO">
+                                <rect key="frame" x="0.0" y="625" width="98.333333333333329" height="79.333333333333371"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="1">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="VWg-Tk-Mff"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ocQ-r0-jSp">
+                                <rect key="frame" x="98.333333333333329" y="386.33333333333331" width="196.33333333333337" height="79.333333333333314"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="C">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="clearButtonPressed" destination="BYZ-38-t0r" eventType="touchUpInside" id="1L1-r6-Pdd"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1000" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="30" translatesAutoresizingMaskIntoConstraints="NO" id="v6a-aT-87c">
+                                <rect key="frame" x="20" y="294.33333333333331" width="353" height="72"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="60"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fhB-50-hsF">
+                                <rect key="frame" x="0.0" y="386.33333333333331" width="98.333333333333329" height="79.333333333333314"/>
+                                <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                                <color key="tintColor" name="AccentColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="">
+                                    <imageReference key="image" image="clock" catalog="system" symbolScale="large"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="showCalculationsList:" destination="BYZ-38-t0r" eventType="touchUpInside" id="UK5-Kh-GCh"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KTR-Oi-mTV">
+                                <rect key="frame" x="98.333333333333343" y="704.33333333333337" width="98.333333333333343" height="79.666666666666629"/>
+                                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                <color key="tintColor" systemColor="systemPinkColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="π">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="30"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="calculatePiButtonPressed" destination="BYZ-38-t0r" eventType="touchUpInside" id="0kh-tV-MQL"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemGray5Color"/>
+                        <constraints>
+                            <constraint firstItem="e33-Nc-64L" firstAttribute="leading" secondItem="Zoe-AF-XJI" secondAttribute="trailing" id="2IS-dl-pZy"/>
+                            <constraint firstItem="gyY-Ai-HBZ" firstAttribute="leading" secondItem="Exi-If-bpE" secondAttribute="trailing" id="2ct-Wo-lBa"/>
+                            <constraint firstItem="KTR-Oi-mTV" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="5aZ-nu-2BW"/>
+                            <constraint firstItem="gOV-xT-ugW" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="7Mu-jU-0ma"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="leading" secondItem="lVN-zO-11x" secondAttribute="leading" id="89K-1n-WVN"/>
+                            <constraint firstItem="e33-Nc-64L" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="8VS-yN-gh3"/>
+                            <constraint firstItem="G9g-7K-gY1" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="8oB-Kb-Hcp"/>
+                            <constraint firstItem="lVN-zO-11x" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="8yW-JM-Oc6"/>
+                            <constraint firstItem="BBY-LG-t98" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="9oJ-eU-2Hx"/>
+                            <constraint firstItem="Zoe-AF-XJI" firstAttribute="leading" secondItem="ARN-QV-B9b" secondAttribute="trailing" id="AfI-Xi-mSo"/>
+                            <constraint firstItem="JMY-Cn-zFe" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="C4V-pZ-VOO"/>
+                            <constraint firstItem="ARN-QV-B9b" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="Ckr-dd-71X"/>
+                            <constraint firstItem="gyY-Ai-HBZ" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="DbS-Zh-D3h"/>
+                            <constraint firstItem="BBY-LG-t98" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="E54-Uj-lYO"/>
+                            <constraint firstItem="gOV-xT-ugW" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="EVx-kh-yOx"/>
+                            <constraint firstItem="v6a-aT-87c" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="FD7-FW-PYO"/>
+                            <constraint firstItem="ARN-QV-B9b" firstAttribute="bottom" secondItem="9Qu-gJ-dXx" secondAttribute="top" id="FUs-bh-5m7"/>
+                            <constraint firstItem="bKY-0B-ZFO" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="GVj-2d-U83"/>
+                            <constraint firstItem="gOV-xT-ugW" firstAttribute="bottom" secondItem="bKY-0B-ZFO" secondAttribute="top" id="HiY-du-ZGG"/>
+                            <constraint firstItem="Zoe-AF-XJI" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="J0h-iG-HGg"/>
+                            <constraint firstItem="KTR-Oi-mTV" firstAttribute="leading" secondItem="vwT-kY-ihb" secondAttribute="trailing" id="J4c-zf-iF6"/>
+                            <constraint firstItem="Zoe-AF-XJI" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="Jfo-sl-E8y"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="vwT-kY-ihb" secondAttribute="bottom" id="Leo-Wy-Pt7"/>
+                            <constraint firstItem="e33-Nc-64L" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="MrT-yk-ZZt"/>
+                            <constraint firstItem="ocQ-r0-jSp" firstAttribute="bottom" secondItem="ARN-QV-B9b" secondAttribute="top" id="MsK-Kx-bhB"/>
+                            <constraint firstItem="9Qu-gJ-dXx" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="N1B-iD-VEY"/>
+                            <constraint firstItem="ocQ-r0-jSp" firstAttribute="trailing" secondItem="a3N-zc-OGS" secondAttribute="leading" id="N2y-Kv-Hre"/>
+                            <constraint firstItem="a3N-zc-OGS" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="NIS-ed-Qud"/>
+                            <constraint firstItem="ocQ-r0-jSp" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.5" id="NiM-3e-Z83"/>
+                            <constraint firstItem="e33-Nc-64L" firstAttribute="bottom" secondItem="JMY-Cn-zFe" secondAttribute="top" id="NxX-KJ-aPL"/>
+                            <constraint firstItem="d9s-yb-6br" firstAttribute="leading" secondItem="bKY-0B-ZFO" secondAttribute="trailing" id="OUe-9O-Y2v"/>
+                            <constraint firstItem="bKY-0B-ZFO" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="Rv6-c8-M4y"/>
+                            <constraint firstItem="gOV-xT-ugW" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="T4g-U1-iTs"/>
+                            <constraint firstItem="KTR-Oi-mTV" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" id="T5g-KF-RnM"/>
+                            <constraint firstItem="gyY-Ai-HBZ" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="TAu-Ik-NZY"/>
+                            <constraint firstItem="fhB-50-hsF" firstAttribute="bottom" secondItem="lVN-zO-11x" secondAttribute="top" id="TwE-5S-W6W"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="BBY-LG-t98" secondAttribute="trailing" id="UxA-V7-YAc"/>
+                            <constraint firstItem="a3N-zc-OGS" firstAttribute="bottom" secondItem="e33-Nc-64L" secondAttribute="top" id="UzG-Ta-5QS"/>
+                            <constraint firstItem="fhB-50-hsF" firstAttribute="trailing" secondItem="ocQ-r0-jSp" secondAttribute="leading" id="VW8-Dg-uon"/>
+                            <constraint firstItem="fhB-50-hsF" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="VzU-28-RmM"/>
+                            <constraint firstItem="KTR-Oi-mTV" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="W7V-b6-H1u"/>
+                            <constraint firstItem="vwT-kY-ihb" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="W8i-O4-b2v"/>
+                            <constraint firstItem="Zoe-AF-XJI" firstAttribute="bottom" secondItem="G9g-7K-gY1" secondAttribute="top" id="YSp-WF-GHl"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="Exi-If-bpE" secondAttribute="bottom" id="ZiR-1m-niG"/>
+                            <constraint firstItem="d9s-yb-6br" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="afO-57-KEz"/>
+                            <constraint firstItem="fhB-50-hsF" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="bek-1r-MBR"/>
+                            <constraint firstItem="G9g-7K-gY1" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="cXv-wj-IHk"/>
+                            <constraint firstItem="lVN-zO-11x" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="cYP-w2-zUt"/>
+                            <constraint firstItem="9Qu-gJ-dXx" firstAttribute="bottom" secondItem="d9s-yb-6br" secondAttribute="top" id="cZa-rE-39p"/>
+                            <constraint firstItem="G9g-7K-gY1" firstAttribute="leading" secondItem="9Qu-gJ-dXx" secondAttribute="trailing" id="egC-cH-9sp"/>
+                            <constraint firstItem="bKY-0B-ZFO" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="evL-w2-aIP"/>
+                            <constraint firstItem="KTR-Oi-mTV" firstAttribute="top" secondItem="d9s-yb-6br" secondAttribute="bottom" id="fKn-Oy-wLs"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="e33-Nc-64L" secondAttribute="trailing" id="gPQ-h5-YHQ"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="gyY-Ai-HBZ" secondAttribute="bottom" id="hht-HZ-Su0"/>
+                            <constraint firstItem="d9s-yb-6br" firstAttribute="bottom" secondItem="KTR-Oi-mTV" secondAttribute="top" id="iIs-xc-Hkj"/>
+                            <constraint firstItem="Go6-lE-xoI" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="iXv-4Q-wJu"/>
+                            <constraint firstItem="Go6-lE-xoI" firstAttribute="leading" secondItem="d9s-yb-6br" secondAttribute="trailing" id="isN-DH-h1S"/>
+                            <constraint firstItem="a3N-zc-OGS" firstAttribute="top" secondItem="v6a-aT-87c" secondAttribute="bottom" constant="20" id="isZ-Jg-YW4"/>
+                            <constraint firstItem="Exi-If-bpE" firstAttribute="leading" secondItem="KTR-Oi-mTV" secondAttribute="trailing" id="j9h-Fn-bQA"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="v6a-aT-87c" secondAttribute="trailing" constant="20" id="jtg-53-V0M"/>
+                            <constraint firstItem="lVN-zO-11x" firstAttribute="bottom" secondItem="gOV-xT-ugW" secondAttribute="top" id="kQI-ji-RKK"/>
+                            <constraint firstItem="vwT-kY-ihb" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="khG-yC-2bw"/>
+                            <constraint firstItem="9Qu-gJ-dXx" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="koI-cc-qoe"/>
+                            <constraint firstItem="JMY-Cn-zFe" firstAttribute="bottom" secondItem="BBY-LG-t98" secondAttribute="top" id="lHE-EE-CbB"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="JMY-Cn-zFe" secondAttribute="trailing" id="lcR-EY-KI9"/>
+                            <constraint firstItem="ARN-QV-B9b" firstAttribute="leading" secondItem="lVN-zO-11x" secondAttribute="trailing" id="lsO-C3-2ph"/>
+                            <constraint firstItem="d9s-yb-6br" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="m4b-7x-B0r"/>
+                            <constraint firstItem="Go6-lE-xoI" firstAttribute="bottom" secondItem="Exi-If-bpE" secondAttribute="top" id="mJ4-5h-Bjl"/>
+                            <constraint firstItem="JMY-Cn-zFe" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="q6p-nF-3X7"/>
+                            <constraint firstItem="ARN-QV-B9b" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="rRi-cu-vux"/>
+                            <constraint firstItem="bKY-0B-ZFO" firstAttribute="bottom" secondItem="vwT-kY-ihb" secondAttribute="top" id="rYm-Br-4CR"/>
+                            <constraint firstItem="ocQ-r0-jSp" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="rs3-5V-h5E"/>
+                            <constraint firstItem="BBY-LG-t98" firstAttribute="bottom" secondItem="gyY-Ai-HBZ" secondAttribute="top" id="sVG-j3-OwD"/>
+                            <constraint firstItem="a3N-zc-OGS" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="spC-ar-gUL"/>
+                            <constraint firstItem="9Qu-gJ-dXx" firstAttribute="leading" secondItem="gOV-xT-ugW" secondAttribute="trailing" id="tcE-WS-CC3"/>
+                            <constraint firstItem="G9g-7K-gY1" firstAttribute="bottom" secondItem="Go6-lE-xoI" secondAttribute="top" id="udc-dS-H9y"/>
+                            <constraint firstItem="Exi-If-bpE" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="w50-TM-0BS"/>
+                            <constraint firstItem="Go6-lE-xoI" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="wSr-9C-McG"/>
+                            <constraint firstItem="Exi-If-bpE" firstAttribute="height" secondItem="6Tk-OE-BBY" secondAttribute="height" multiplier="0.13" id="xU8-Xj-xdS"/>
+                            <constraint firstItem="vwT-kY-ihb" firstAttribute="width" secondItem="6Tk-OE-BBY" secondAttribute="width" multiplier="0.25" id="yGD-ep-JJi"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="a3N-zc-OGS" secondAttribute="trailing" id="yeB-X1-DaZ"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="BGO-PS-X3O"/>
+                    <connections>
+                        <outlet property="label" destination="v6a-aT-87c" id="slg-fd-4qS"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1064.885496183206" y="130.98591549295776"/>
+        </scene>
+        <!--Calculations List View Controller-->
+        <scene sceneID="x6F-Vh-Ibz">
+            <objects>
+                <viewController storyboardIdentifier="CalculationsListViewController" id="RUv-9j-1Yt" customClass="CalculationsListViewController" customModule="TinkoffCalculator" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="x7Y-Ko-I8p">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="dCC-6i-5P0">
+                                <rect key="frame" x="0.0" y="118" width="393" height="666"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="xJo-Zk-FxG"/>
+                        <color key="backgroundColor" systemColor="systemGray4Color"/>
+                        <constraints>
+                            <constraint firstItem="dCC-6i-5P0" firstAttribute="top" secondItem="x7Y-Ko-I8p" secondAttribute="top" id="9rs-Lv-7Cs"/>
+                            <constraint firstItem="dCC-6i-5P0" firstAttribute="trailing" secondItem="xJo-Zk-FxG" secondAttribute="trailing" id="AYT-XH-PNS"/>
+                            <constraint firstItem="dCC-6i-5P0" firstAttribute="top" secondItem="x7Y-Ko-I8p" secondAttribute="top" id="ImB-k5-lUz"/>
+                            <constraint firstItem="dCC-6i-5P0" firstAttribute="bottom" secondItem="xJo-Zk-FxG" secondAttribute="bottom" id="cwy-ib-B5M"/>
+                            <constraint firstItem="dCC-6i-5P0" firstAttribute="top" secondItem="xJo-Zk-FxG" secondAttribute="top" id="ewd-8B-uAG"/>
+                            <constraint firstItem="dCC-6i-5P0" firstAttribute="top" secondItem="x7Y-Ko-I8p" secondAttribute="top" id="jOL-QF-rLE"/>
+                            <constraint firstItem="dCC-6i-5P0" firstAttribute="leading" secondItem="xJo-Zk-FxG" secondAttribute="leading" id="kUV-VI-pac"/>
+                            <constraint firstItem="dCC-6i-5P0" firstAttribute="trailing" secondItem="xJo-Zk-FxG" secondAttribute="trailing" id="odU-J5-lOj"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="uLG-fv-Xpp"/>
+                    <connections>
+                        <outlet property="tableView" destination="dCC-6i-5P0" id="PN2-Nv-7MB"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="903-TT-w7x" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1881.679389312977" y="130.98591549295776"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="RNq-Xg-ugT">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="mX2-p1-PeK" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="3mQ-7a-czj">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="5qr-MC-2Yf"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="K60-Ud-7A8" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="138.1679389312977" y="130.98591549295776"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="clock" catalog="system" width="128" height="123"/>
+        <namedColor name="AccentColor">
+            <color red="0.0" green="0.46000000000000002" blue="0.89000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="groupTableViewBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray4Color">
+            <color red="0.81960784310000001" green="0.81960784310000001" blue="0.83921568629999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGray5Color">
+            <color red="0.8980392157" green="0.8980392157" blue="0.91764705879999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGroupedBackgroundColor">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.1764705882" blue="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
